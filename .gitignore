@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.idea/
+.venv/
+venv/
+*.log
+
+# 本地测试图片与处理中间图
+photos/
+test/
