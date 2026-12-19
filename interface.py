@@ -235,8 +235,8 @@ class Ui_MainWindow:
             num_pixmap = self.cv2_to_pixmap(numImg)
             self.numImgLabel.setPixmap(
                 num_pixmap.scaled(
-                    self.numImgLabel.width() * 1.5,  # 放大1.5倍
-                    self.numImgLabel.height() * 1.5,
+                    self.numImgLabel.width(),
+                    self.numImgLabel.height(),
                     Qt.KeepAspectRatio,
                     Qt.SmoothTransformation
                 )
@@ -248,8 +248,8 @@ class Ui_MainWindow:
             course_pixmap = self.cv2_to_pixmap(courseImg)
             self.courseImgLabel.setPixmap(
                 course_pixmap.scaled(
-                    self.courseImgLabel.width() * 1.5,  # 放大1.5倍
-                    self.courseImgLabel.height() * 1.5,
+                    self.courseImgLabel.width(),
+                    self.courseImgLabel.height(),
                     Qt.KeepAspectRatio,
                     Qt.SmoothTransformation
                 )
@@ -261,8 +261,8 @@ class Ui_MainWindow:
             ans_pixmap = self.cv2_to_pixmap(ansImg)
             self.ansImgLabel.setPixmap(
                 ans_pixmap.scaled(
-                    self.ansImgLabel.width() * 1.2,  # 放大1.2倍
-                    self.ansImgLabel.height() * 1.2,
+                    self.ansImgLabel.width(),  # 放大1.2倍
+                    self.ansImgLabel.height(),
                     Qt.KeepAspectRatio,
                     Qt.SmoothTransformation
                 )
